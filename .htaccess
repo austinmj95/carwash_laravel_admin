@@ -1,0 +1,12 @@
+#Disable directory browsing
+		Options -Indexes
+
+#hide a Specific File
+		<Files .env>
+		order allow,deny
+		Deny from all
+		</Files>
+		<Files composer.json>
+		Order allow,deny
+		Deny from all
+		</Files>
